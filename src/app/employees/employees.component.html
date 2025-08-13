@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>Employees</h2>
+  <button mat-raised-button color="primary">Add Employee</button>
+  <table mat-table [dataSource]="employees" class="mat-elevation-z8" *ngIf="employees.length">
+    <ng-container matColumnDef="id">
+      <th mat-header-cell *matHeaderCellDef> ID </th>
+      <td mat-cell *matCellDef="let element"> {{element.id}} </td>
+    </ng-container>
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef> Name </th>
+      <td mat-cell *matCellDef="let element"> {{element.name}} </td>
+    </ng-container>
+    <ng-container matColumnDef="email">
+      <th mat-header-cell *matHeaderCellDef> Email </th>
+      <td mat-cell *matCellDef="let element"> {{element.email}} </td>
+    </ng-container>
+    <tr mat-header-row *matHeaderRowDef="['id', 'name', 'email']"></tr>
+    <tr mat-row *matRowDef="let row; columns: ['id', 'name', 'email'];"></tr>
+  </table>
+  <p *ngIf="!employees.length">No employees found.</p>
+</div>

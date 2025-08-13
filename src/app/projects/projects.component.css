@@ -1,0 +1,14 @@
+.container {
+  margin: 32px auto;
+  max-width: 800px;
+}
+h2 {
+  margin-bottom: 16px;
+}
+table {
+  width: 100%;
+  margin-top: 16px;
+}
+button {
+  margin-bottom: 16px;
+}
